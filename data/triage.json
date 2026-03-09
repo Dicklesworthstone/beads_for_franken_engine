@@ -1,0 +1,794 @@
+{
+  "meta": {
+    "version": "1.0.0",
+    "generated_at": "2026-03-08T19:19:53.567722569-05:00",
+    "phase2_ready": true,
+    "issue_count": 1180,
+    "compute_time_ms": 3
+  },
+  "quick_ref": {
+    "open_count": 327,
+    "actionable_count": 63,
+    "blocked_count": 264,
+    "in_progress_count": 96,
+    "top_picks": [
+      {
+        "id": "bd-1lsy.6.2",
+        "title": "[RGC-502] Implement runtime IFC labels, declassification policy checks, and receipt linkage",
+        "score": 0.35338774950194407,
+        "reasons": [
+          "🎯 Completing this unblocks 3 downstream issues (bd-1lsy.6.5, bd-1lsy.7.25, bd-1lsy.7.25.1)",
+          "🚧 In progress - already being worked",
+          "🚨 High priority (P0) - prioritize this work"
+        ],
+        "unblocks": 3
+      },
+      {
+        "id": "bd-1lsy.7.3",
+        "title": "[RGC-603] Implement optimized compilation tier (Cranelift-backed) with deopt guards",
+        "score": 0.29647419730454305,
+        "reasons": [
+          "🔓 Unblocks 1 item(s): bd-1lsy.7.6.1",
+          "🚧 In progress - already being worked",
+          "🚨 High priority (P1) - prioritize this work"
+        ],
+        "unblocks": 1
+      },
+      {
+        "id": "bd-1lsy.3.4.1",
+        "title": "[RGC-205A] Convert high-impact TS-only constructs to syntax-aware normalization passes",
+        "score": 0.29385815445929897,
+        "reasons": [
+          "🔓 Unblocks 2 item(s): bd-1lsy.3.5.1, bd-1lsy.3.5.2",
+          "🚧 In progress - already being worked",
+          "🚨 High priority (P0) - prioritize this work"
+        ],
+        "unblocks": 2
+      }
+    ]
+  },
+  "recommendations": [
+    {
+      "id": "bd-ntq",
+      "title": "[10.2] VM Core - Comprehensive Execution Epic",
+      "type": "epic",
+      "status": "open",
+      "priority": 0,
+      "labels": [
+        "execution-epic",
+        "plan",
+        "section-10-2"
+      ],
+      "score": 0.37636264351785204,
+      "breakdown": {
+        "pagerank": 0.04387736765426904,
+        "betweenness": 0.03603437973985384,
+        "blocker_ratio": 0.09285714285714286,
+        "staleness": 0.020171276793973885,
+        "priority_boost": 0.1,
+        "time_to_impact": 0.09625,
+        "urgency": 0.045398650561854055,
+        "risk": 0.017357815989837877,
+        "pagerank_norm": 0.19944258024667746,
+        "betweenness_norm": 0.18017189869926922,
+        "blocker_ratio_norm": 0.7142857142857143,
+        "staleness_norm": 0.40342553587947766,
+        "priority_boost_norm": 1,
+        "time_to_impact_norm": 0.9624999999999999,
+        "urgency_norm": 0.45398650561854054,
+        "risk_norm": 0.17357815989837877,
+        "time_to_impact_explanation": "Deep in critical path (depth 10), median estimate 60m",
+        "urgency_explanation": "aging (17 days)",
+        "risk_explanation": "Low risk - stable dependency structure",
+        "risk_signals": {
+          "fan_variance": 0.4018187817080398,
+          "activity_churn": 0.11010841795322271,
+          "cross_repo_risk": 0,
+          "status_risk": 0.1,
+          "composite_risk": 0.17357815989837877,
+          "explanation": "Low risk - stable dependency structure"
+        }
+      },
+      "action": "Work on bd-2mds first to unblock this",
+      "reasons": [
+        "🔓 Unblocks 2 item(s): bd-3ch, bd-3vk",
+        "📅 Last updated 12 days ago",
+        "✅ Currently unclaimed - available for work",
+        "⏳ Blocked by 2 items - need to clear dependencies",
+        "🚨 High priority (P0) - prioritize this work"
+      ],
+      "unblocks_ids": [
+        "bd-3ch",
+        "bd-3vk"
+      ],
+      "blocked_by": [
+        "bd-2mds",
+        "bd-2mds.1.8.4"
+      ]
+    },
+    {
+      "id": "bd-1lsy.6.2",
+      "title": "[RGC-502] Implement runtime IFC labels, declassification policy checks, and receipt linkage",
+      "type": "task",
+      "status": "in_progress",
+      "priority": 0,
+      "labels": [
+        "ifc",
+        "rgc",
+        "security"
+      ],
+      "score": 0.35338774950194407,
+      "breakdown": {
+        "pagerank": 0.017091990294587273,
+        "betweenness": 0.022392793124052034,
+        "blocker_ratio": 0.07428571428571429,
+        "staleness": 0.0066296148306833145,
+        "priority_boost": 0.1,
+        "time_to_impact": 0.09625,
+        "urgency": 0.03631322586278881,
+        "risk": 0.02330487517638019,
+        "pagerank_norm": 0.07769086497539669,
+        "betweenness_norm": 0.11196396562026016,
+        "blocker_ratio_norm": 0.5714285714285714,
+        "staleness_norm": 0.13259229661366628,
+        "priority_boost_norm": 1,
+        "time_to_impact_norm": 0.9624999999999999,
+        "urgency_norm": 0.36313225862788806,
+        "risk_norm": 0.2330487517638019,
+        "time_to_impact_explanation": "Deep in critical path (depth 24), median estimate 60m",
+        "urgency_explanation": "moderate time pressure",
+        "risk_explanation": "Moderate risk",
+        "risk_signals": {
+          "fan_variance": 0.22097086912079608,
+          "activity_churn": 0.4891916367585436,
+          "cross_repo_risk": 0,
+          "status_risk": 0.1,
+          "composite_risk": 0.2330487517638019,
+          "explanation": "Moderate risk"
+        }
+      },
+      "action": "Continue work on this issue",
+      "reasons": [
+        "🎯 Completing this unblocks 3 downstream issues (bd-1lsy.6.5, bd-1lsy.7.25, bd-1lsy.7.25.1)",
+        "🚧 In progress - already being worked",
+        "🚨 High priority (P0) - prioritize this work"
+      ],
+      "unblocks_ids": [
+        "bd-1lsy.6.5",
+        "bd-1lsy.7.25",
+        "bd-1lsy.7.25.1"
+      ]
+    },
+    {
+      "id": "bd-1lsy.8.4.1",
+      "title": "[RGC-704A] Curate a provenance-backed arbitrary-JS/TS workload corpus for benchmark and parity gates",
+      "type": "task",
+      "status": "open",
+      "priority": 1,
+      "labels": [
+        "benchmarking",
+        "methodology",
+        "rgc"
+      ],
+      "score": 0.31298321455523825,
+      "breakdown": {
+        "pagerank": 0.029741832818436606,
+        "betweenness": 0.026414487291446433,
+        "blocker_ratio": 0.11142857142857143,
+        "staleness": 0.00004746009705721451,
+        "priority_boost": 0.07500000000000001,
+        "time_to_impact": 0.09625,
+        "urgency": 0.01695617379474681,
+        "risk": 0.021472427310059196,
+        "pagerank_norm": 0.13519014917471184,
+        "betweenness_norm": 0.13207243645723216,
+        "blocker_ratio_norm": 0.8571428571428571,
+        "staleness_norm": 0.0009492019411442901,
+        "priority_boost_norm": 0.75,
+        "time_to_impact_norm": 0.9624999999999999,
+        "urgency_norm": 0.1695617379474681,
+        "risk_norm": 0.21472427310059194,
+        "time_to_impact_explanation": "Deep in critical path (depth 27), median estimate 60m",
+        "urgency_explanation": "moderate time pressure",
+        "risk_explanation": "Moderate risk",
+        "risk_signals": {
+          "fan_variance": 0.2530095666777243,
+          "activity_churn": 0.39607134365758223,
+          "cross_repo_risk": 0,
+          "status_risk": 0.1,
+          "composite_risk": 0.21472427310059194,
+          "explanation": "Moderate risk"
+        }
+      },
+      "action": "Work on bd-1lsy.11.20.1 first to unblock this",
+      "reasons": [
+        "🔓 Unblocks 1 item(s): bd-1lsy.7.12.1",
+        "✅ Currently unclaimed - available for work",
+        "⏳ Blocked by 3 items - need to clear dependencies",
+        "🚨 High priority (P1) - prioritize this work"
+      ],
+      "unblocks_ids": [
+        "bd-1lsy.7.12.1"
+      ],
+      "blocked_by": [
+        "bd-1lsy.11.20.1",
+        "bd-1lsy.5.4",
+        "bd-1lsy.8.1"
+      ]
+    },
+    {
+      "id": "bd-1lsy.9.3",
+      "title": "[RGC-803] Build fuzz + metamorphic + adversarial differential campaigns",
+      "type": "task",
+      "status": "in_progress",
+      "priority": 1,
+      "labels": [
+        "fuzzing",
+        "rgc",
+        "verification"
+      ],
+      "score": 0.31218164044663393,
+      "breakdown": {
+        "pagerank": 0.008479775995339335,
+        "betweenness": 0.2,
+        "blocker_ratio": 0.027857142857142858,
+        "staleness": 0.004668778543305807,
+        "priority_boost": 0.07500000000000001,
+        "time_to_impact": 0.07525,
+        "urgency": 0.0363131057628023,
+        "risk": 0.0184049689080297,
+        "pagerank_norm": 0.03854443634245153,
+        "betweenness_norm": 1,
+        "blocker_ratio_norm": 0.21428571428571427,
+        "staleness_norm": 0.09337557086611613,
+        "priority_boost_norm": 0.75,
+        "time_to_impact_norm": 0.7525,
+        "urgency_norm": 0.363131057628023,
+        "risk_norm": 0.184049689080297,
+        "time_to_impact_explanation": "Deep in critical path (depth 7), median estimate 60m",
+        "urgency_explanation": "moderate time pressure",
+        "risk_explanation": "Low risk - stable dependency structure",
+        "risk_signals": {
+          "fan_variance": 0.13806701271484073,
+          "activity_churn": 0.40876528421948255,
+          "cross_repo_risk": 0,
+          "status_risk": 0.1,
+          "composite_risk": 0.184049689080297,
+          "explanation": "Low risk - stable dependency structure"
+        }
+      },
+      "action": "Work on bd-1lsy.11.14 first to unblock this",
+      "reasons": [
+        "🔀 Critical path bottleneck (betweenness: 100%)",
+        "🚧 In progress - already being worked",
+        "⏳ Blocked by 5 items - need to clear dependencies",
+        "🚨 High priority (P1) - prioritize this work"
+      ],
+      "blocked_by": [
+        "bd-1lsy.11.14",
+        "bd-1lsy.11.7",
+        "bd-1lsy.11.8",
+        "bd-1lsy.11.9",
+        "bd-1lsy.9.2"
+      ]
+    },
+    {
+      "id": "bd-1yq",
+      "title": "[10.5] Extension Host + Security - Comprehensive Execution Epic",
+      "type": "epic",
+      "status": "open",
+      "priority": 1,
+      "labels": [
+        "execution-epic",
+        "plan",
+        "section-10-5"
+      ],
+      "score": 0.3108226634277924,
+      "breakdown": {
+        "pagerank": 0.03184758896884024,
+        "betweenness": 0.0003860826400698626,
+        "blocker_ratio": 0.13,
+        "staleness": 0.0274582162498419,
+        "priority_boost": 0.07500000000000001,
+        "time_to_impact": 0.08225,
+        "urgency": 0.045398649096469956,
+        "risk": 0.008834696513052907,
+        "pagerank_norm": 0.1447617680401829,
+        "betweenness_norm": 0.001930413200349313,
+        "blocker_ratio_norm": 1,
+        "staleness_norm": 0.549164324996838,
+        "priority_boost_norm": 0.75,
+        "time_to_impact_norm": 0.8225,
+        "urgency_norm": 0.4539864909646995,
+        "risk_norm": 0.08834696513052906,
+        "time_to_impact_explanation": "Deep in critical path (depth 8), median estimate 60m",
+        "urgency_explanation": "aging (17 days)",
+        "risk_explanation": "Low risk - stable dependency structure",
+        "risk_signals": {
+          "fan_variance": 0.22243913025065232,
+          "activity_churn": 0.0053840868511111925,
+          "cross_repo_risk": 0,
+          "status_risk": 0.1,
+          "composite_risk": 0.08834696513052906,
+          "explanation": "Low risk - stable dependency structure"
+        }
+      },
+      "action": "Work on bd-3ch first to unblock this",
+      "reasons": [
+        "🔓 Unblocks 1 item(s): bd-2g9",
+        "🕐 No activity in 16 days - may need review",
+        "✅ Currently unclaimed - available for work",
+        "⏳ Blocked by 2 items - need to clear dependencies",
+        "🚨 High priority (P1) - prioritize this work"
+      ],
+      "unblocks_ids": [
+        "bd-2g9"
+      ],
+      "blocked_by": [
+        "bd-3ch",
+        "bd-ntq"
+      ]
+    },
+    {
+      "id": "bd-1lsy.10.1",
+      "title": "[RGC-901] Deliver real frankenctl command surface for compile/run/verify/benchmark/replay workflows",
+      "type": "task",
+      "status": "in_progress",
+      "priority": 1,
+      "labels": [
+        "cli",
+        "release",
+        "rgc"
+      ],
+      "score": 0.3100160589606607,
+      "breakdown": {
+        "pagerank": 0.022516176538479274,
+        "betweenness": 0.055425698537340765,
+        "blocker_ratio": 0.13,
+        "staleness": 0.004760568839067072,
+        "priority_boost": 0.07500000000000001,
+        "time_to_impact": 0.09625,
+        "urgency": 0.03631308724738592,
+        "risk": 0.0226145530672423,
+        "pagerank_norm": 0.10234625699308761,
+        "betweenness_norm": 0.2771284926867038,
+        "blocker_ratio_norm": 1,
+        "staleness_norm": 0.09521137678134142,
+        "priority_boost_norm": 0.75,
+        "time_to_impact_norm": 0.9624999999999999,
+        "urgency_norm": 0.36313087247385917,
+        "risk_norm": 0.226145530672423,
+        "time_to_impact_explanation": "Deep in critical path (depth 22), median estimate 60m",
+        "urgency_explanation": "moderate time pressure",
+        "risk_explanation": "Moderate risk",
+        "risk_signals": {
+          "fan_variance": 0.2146567136753424,
+          "activity_churn": 0.47249505523273416,
+          "cross_repo_risk": 0,
+          "status_risk": 0.1,
+          "composite_risk": 0.226145530672423,
+          "explanation": "Moderate risk"
+        }
+      },
+      "action": "Work on bd-1lsy.3.5.3 first to unblock this",
+      "reasons": [
+        "🚧 In progress - already being worked",
+        "⏳ Blocked by 5 items - need to clear dependencies",
+        "🚨 High priority (P1) - prioritize this work"
+      ],
+      "blocked_by": [
+        "bd-1lsy.3.5.3",
+        "bd-1lsy.4.10.3",
+        "bd-1lsy.4.11.1",
+        "bd-1lsy.4.9.3",
+        "bd-1lsy.8.1"
+      ]
+    },
+    {
+      "id": "bd-1lsy.5.4",
+      "title": "[RGC-404] Build npm compatibility matrix and unblock top package cohorts",
+      "type": "task",
+      "status": "open",
+      "priority": 2,
+      "labels": [
+        "compatibility",
+        "interop",
+        "rgc"
+      ],
+      "score": 0.30167085425177614,
+      "breakdown": {
+        "pagerank": 0.02939275125104756,
+        "betweenness": 0.023969297237670637,
+        "blocker_ratio": 0.08357142857142857,
+        "staleness": 0.00007854268782089122,
+        "priority_boost": 0.05,
+        "time_to_impact": 0.09625,
+        "urgency": 0.036313245967659724,
+        "risk": 0.02001330209909278,
+        "pagerank_norm": 0.1336034147774889,
+        "betweenness_norm": 0.11984648618835318,
+        "blocker_ratio_norm": 0.6428571428571429,
+        "staleness_norm": 0.0015708537564178243,
+        "priority_boost_norm": 0.5,
+        "time_to_impact_norm": 0.9624999999999999,
+        "urgency_norm": 0.36313245967659724,
+        "risk_norm": 0.20013302099092778,
+        "time_to_impact_explanation": "Deep in critical path (depth 28), median estimate 60m",
+        "urgency_explanation": "moderate time pressure",
+        "risk_explanation": "Moderate risk",
+        "risk_signals": {
+          "fan_variance": 0.13636363636363635,
+          "activity_churn": 0.4640797669394563,
+          "cross_repo_risk": 0,
+          "status_risk": 0.1,
+          "composite_risk": 0.20013302099092778,
+          "explanation": "Moderate risk"
+        }
+      },
+      "action": "Work on bd-1lsy.5.2 first to unblock this",
+      "reasons": [
+        "🔓 Unblocks 1 item(s): bd-1lsy.5.9.1",
+        "✅ Currently unclaimed - available for work",
+        "⏳ Blocked by bd-1lsy.5.2 - complete that first"
+      ],
+      "unblocks_ids": [
+        "bd-1lsy.5.9.1"
+      ],
+      "blocked_by": [
+        "bd-1lsy.5.2"
+      ]
+    },
+    {
+      "id": "bd-1lsy.7.6.1",
+      "title": "[RGC-606A] Implement the canonical shape-transition algebra and property-cell invalidation contract",
+      "type": "task",
+      "status": "open",
+      "priority": 0,
+      "labels": [
+        "performance",
+        "rgc",
+        "runtime"
+      ],
+      "score": 0.2972418749993617,
+      "breakdown": {
+        "pagerank": 0.032816956364027046,
+        "betweenness": 0.012097256055522362,
+        "blocker_ratio": 0.027857142857142858,
+        "staleness": 0.0047787948599646995,
+        "priority_boost": 0.1,
+        "time_to_impact": 0.09625,
+        "urgency": 0.016804708645652502,
+        "risk": 0.00594748496689273,
+        "pagerank_norm": 0.1491679834728502,
+        "betweenness_norm": 0.060486280277611805,
+        "blocker_ratio_norm": 0.21428571428571427,
+        "staleness_norm": 0.09557589719929399,
+        "priority_boost_norm": 1,
+        "time_to_impact_norm": 0.9624999999999999,
+        "urgency_norm": 0.168047086456525,
+        "risk_norm": 0.0594748496689273,
+        "time_to_impact_explanation": "Deep in critical path (depth 29), median estimate 60m",
+        "urgency_explanation": "moderate time pressure",
+        "risk_explanation": "Low risk - stable dependency structure",
+        "risk_signals": {
+          "fan_variance": 0.13157894736842105,
+          "activity_churn": 0.000003884861336595836,
+          "cross_repo_risk": 0,
+          "status_risk": 0.1,
+          "composite_risk": 0.0594748496689273,
+          "explanation": "Low risk - stable dependency structure"
+        }
+      },
+      "action": "Work on bd-1lsy.7.3 first to unblock this",
+      "reasons": [
+        "🔓 Unblocks 2 item(s): bd-1lsy.7.23.1, bd-1lsy.7.6.2",
+        "✅ Currently unclaimed - available for work",
+        "⏳ Blocked by bd-1lsy.7.3 - complete that first",
+        "🚨 High priority (P0) - prioritize this work"
+      ],
+      "unblocks_ids": [
+        "bd-1lsy.7.23.1",
+        "bd-1lsy.7.6.2"
+      ],
+      "blocked_by": [
+        "bd-1lsy.7.3"
+      ]
+    },
+    {
+      "id": "bd-1lsy.7.3",
+      "title": "[RGC-603] Implement optimized compilation tier (Cranelift-backed) with deopt guards",
+      "type": "task",
+      "status": "in_progress",
+      "priority": 1,
+      "labels": [
+        "compiler",
+        "performance",
+        "rgc"
+      ],
+      "score": 0.29647419730454305,
+      "breakdown": {
+        "pagerank": 0.04518589725345497,
+        "betweenness": 0.0007721652801397252,
+        "blocker_ratio": 0.11142857142857143,
+        "staleness": 0.008382479763223014,
+        "priority_boost": 0.07500000000000001,
+        "time_to_impact": 0.09625,
+        "urgency": 0.03631317976684167,
+        "risk": 0.007345131228545032,
+        "pagerank_norm": 0.20539044206115895,
+        "betweenness_norm": 0.003860826400698626,
+        "blocker_ratio_norm": 0.8571428571428571,
+        "staleness_norm": 0.16764959526446027,
+        "priority_boost_norm": 0.75,
+        "time_to_impact_norm": 0.9624999999999999,
+        "urgency_norm": 0.3631317976684167,
+        "risk_norm": 0.07345131228545032,
+        "time_to_impact_explanation": "Deep in critical path (depth 30), median estimate 60m",
+        "urgency_explanation": "moderate time pressure",
+        "risk_explanation": "Low risk - stable dependency structure",
+        "risk_signals": {
+          "fan_variance": 0,
+          "activity_churn": 0.17817104095150108,
+          "cross_repo_risk": 0,
+          "status_risk": 0.1,
+          "composite_risk": 0.07345131228545032,
+          "explanation": "Low risk - stable dependency structure"
+        }
+      },
+      "action": "Continue work on this issue",
+      "reasons": [
+        "🔓 Unblocks 1 item(s): bd-1lsy.7.6.1",
+        "🚧 In progress - already being worked",
+        "🚨 High priority (P1) - prioritize this work"
+      ],
+      "unblocks_ids": [
+        "bd-1lsy.7.6.1"
+      ]
+    },
+    {
+      "id": "bd-1lsy.3.4.1",
+      "title": "[RGC-205A] Convert high-impact TS-only constructs to syntax-aware normalization passes",
+      "type": "task",
+      "status": "in_progress",
+      "priority": 0,
+      "labels": [
+        "frontend",
+        "rgc",
+        "typescript"
+      ],
+      "score": 0.29385815445929897,
+      "breakdown": {
+        "pagerank": 0.042262468093816404,
+        "betweenness": 0.002832191938226778,
+        "blocker_ratio": 0.04642857142857143,
+        "staleness": 0.0013909848967493055,
+        "priority_boost": 0.1,
+        "time_to_impact": 0.09625,
+        "urgency": 0.01695694433069719,
+        "risk": 0.027961917110937484,
+        "pagerank_norm": 0.19210212769916546,
+        "betweenness_norm": 0.014160959691133889,
+        "blocker_ratio_norm": 0.35714285714285715,
+        "staleness_norm": 0.02781969793498611,
+        "priority_boost_norm": 1,
+        "time_to_impact_norm": 0.9624999999999999,
+        "urgency_norm": 0.16956944330697188,
+        "risk_norm": 0.27961917110937484,
+        "time_to_impact_explanation": "Deep in critical path (depth 30), median estimate 60m",
+        "urgency_explanation": "moderate time pressure",
+        "risk_explanation": "Risk factors: high activity churn",
+        "risk_signals": {
+          "fan_variance": 0.16666666666666666,
+          "activity_churn": 0.6987305703645827,
+          "cross_repo_risk": 0,
+          "status_risk": 0.1,
+          "composite_risk": 0.27961917110937484,
+          "explanation": "Risk factors: high activity churn"
+        }
+      },
+      "action": "Continue work on this issue",
+      "reasons": [
+        "🔓 Unblocks 2 item(s): bd-1lsy.3.5.1, bd-1lsy.3.5.2",
+        "🚧 In progress - already being worked",
+        "🚨 High priority (P0) - prioritize this work"
+      ],
+      "unblocks_ids": [
+        "bd-1lsy.3.5.1",
+        "bd-1lsy.3.5.2"
+      ]
+    }
+  ],
+  "quick_wins": [
+    {
+      "id": "bd-1lsy.3.4.1",
+      "title": "[RGC-205A] Convert high-impact TS-only constructs to syntax-aware normalization passes",
+      "score": 0.9339850002884625,
+      "reason": "Unblocks 2 items, high priority",
+      "unblocks_ids": [
+        "bd-1lsy.3.5.1",
+        "bd-1lsy.3.5.2"
+      ]
+    },
+    {
+      "id": "bd-1lsy.7.6.1",
+      "title": "[RGC-606A] Implement the canonical shape-transition algebra and property-cell invalidation contract",
+      "score": 0.9339850002884625,
+      "reason": "Unblocks 2 items, high priority",
+      "unblocks_ids": [
+        "bd-1lsy.7.23.1",
+        "bd-1lsy.7.6.2"
+      ]
+    },
+    {
+      "id": "bd-2mds.1.7.2",
+      "title": "[PSRP-07.2] Execute x86_64 and arm64 reproducibility matrix",
+      "score": 0.9339850002884625,
+      "reason": "Unblocks 2 items, high priority",
+      "unblocks_ids": [
+        "bd-2mds.1.7.3",
+        "bd-2mds.1.8.3"
+      ]
+    },
+    {
+      "id": "bd-1lsy.1.7.2",
+      "title": "[RGC-017B] Compute entitlement verdicts, minimal cut sets, and impossibility certificates for blocked claims",
+      "score": 0.9,
+      "reason": "Unblocks 1 items, high priority",
+      "unblocks_ids": [
+        "bd-1lsy.1.7.3"
+      ]
+    },
+    {
+      "id": "bd-1lsy.11.20.1",
+      "title": "[RGC-066A] Define deterministic sampling, sketch, and distortion contracts for engine telemetry",
+      "score": 0.9,
+      "reason": "Unblocks 1 items, high priority",
+      "unblocks_ids": [
+        "bd-1lsy.11.20.2"
+      ]
+    }
+  ],
+  "blockers_to_clear": [
+    {
+      "id": "bd-1lsy.6.2",
+      "title": "[RGC-502] Implement runtime IFC labels, declassification policy checks, and receipt linkage",
+      "unblocks_count": 3,
+      "unblocks_ids": [
+        "bd-1lsy.6.5",
+        "bd-1lsy.7.25",
+        "bd-1lsy.7.25.1"
+      ],
+      "actionable": true
+    },
+    {
+      "id": "bd-1lsy.3.4.1",
+      "title": "[RGC-205A] Convert high-impact TS-only constructs to syntax-aware normalization passes",
+      "unblocks_count": 2,
+      "unblocks_ids": [
+        "bd-1lsy.3.5.1",
+        "bd-1lsy.3.5.2"
+      ],
+      "actionable": true
+    },
+    {
+      "id": "bd-1lsy.3.5.3",
+      "title": "[RGC-204C] Add shipped-path JS/TS parity harness across library and frankenctl entrypoints",
+      "unblocks_count": 2,
+      "unblocks_ids": [
+        "bd-1lsy.9.5",
+        "bd-1lsy.9.6"
+      ],
+      "actionable": false,
+      "blocked_by": [
+        "bd-1lsy.3.5.1",
+        "bd-1lsy.3.5.2"
+      ]
+    },
+    {
+      "id": "bd-1lsy.5.2",
+      "title": "[RGC-402] Implement CJS loader and ESM\u003c-\u003eCJS interop behavior",
+      "unblocks_count": 2,
+      "unblocks_ids": [
+        "bd-1lsy.5.4",
+        "bd-1lsy.5.8"
+      ],
+      "actionable": true
+    },
+    {
+      "id": "bd-1lsy.7.6.1",
+      "title": "[RGC-606A] Implement the canonical shape-transition algebra and property-cell invalidation contract",
+      "unblocks_count": 2,
+      "unblocks_ids": [
+        "bd-1lsy.7.23.1",
+        "bd-1lsy.7.6.2"
+      ],
+      "actionable": false,
+      "blocked_by": [
+        "bd-1lsy.7.3"
+      ]
+    }
+  ],
+  "project_health": {
+    "counts": {
+      "total": 1180,
+      "open": 327,
+      "closed": 853,
+      "blocked": 264,
+      "actionable": 63,
+      "by_status": {
+        "blocked": 7,
+        "closed": 853,
+        "in_progress": 96,
+        "open": 224
+      },
+      "by_type": {
+        "bug": 11,
+        "epic": 58,
+        "feature": 20,
+        "initiative": 1,
+        "task": 1089,
+        "test": 1
+      },
+      "by_priority": {
+        "0": 294,
+        "1": 432,
+        "2": 413,
+        "3": 39,
+        "4": 2
+      }
+    },
+    "graph": {
+      "node_count": 1180,
+      "edge_count": 1916,
+      "density": 0.0013772084932649042,
+      "has_cycles": false,
+      "phase2_ready": true
+    },
+    "velocity": {
+      "closed_last_7_days": 65,
+      "closed_last_30_days": 853,
+      "avg_days_to_close": 0.8956617036611089,
+      "weekly": [
+        {
+          "week_start": "2026-03-09T00:00:00Z",
+          "closed": 0
+        },
+        {
+          "week_start": "2026-03-02T00:00:00Z",
+          "closed": 65
+        },
+        {
+          "week_start": "2026-02-23T00:00:00Z",
+          "closed": 225
+        },
+        {
+          "week_start": "2026-02-16T00:00:00Z",
+          "closed": 563
+        },
+        {
+          "week_start": "2026-02-09T00:00:00Z",
+          "closed": 0
+        },
+        {
+          "week_start": "2026-02-02T00:00:00Z",
+          "closed": 0
+        },
+        {
+          "week_start": "2026-01-26T00:00:00Z",
+          "closed": 0
+        },
+        {
+          "week_start": "2026-01-19T00:00:00Z",
+          "closed": 0
+        }
+      ]
+    }
+  },
+  "commands": {
+    "claim_top": "CI=1 br update bd-ntq --status in_progress --json",
+    "show_top": "CI=1 br show bd-ntq --json",
+    "list_ready": "CI=1 br ready --json",
+    "list_blocked": "CI=1 br blocked --json",
+    "refresh_triage": "bv --robot-triage"
+  }
+}

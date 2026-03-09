@@ -1,0 +1,694 @@
+{
+  "generated_at": "2026-03-09T00:20:05Z",
+  "commits": [
+    {
+      "sha": "c8851bbd238097f0a170769786f13a4080627b49",
+      "date": "2026-02-20T17:11:31-06:00",
+      "message": "test+docs: add test suites, CI scripts, ADR update, risk register, and reproducibility artifacts",
+      "beads_added": [
+        "bd-29a1",
+        "bd-1n78",
+        "bd-1nh",
+        "bd-1edh",
+        "bd-15g2",
+        "bd-2cq",
+        "bd-352c",
+        "bd-1r25",
+        "bd-2xu5",
+        "bd-3oc",
+        "bd-30vf",
+        "bd-89l2",
+        "bd-34l",
+        "bd-3o95",
+        "bd-nhp",
+        "bd-1o2",
+        "bd-rr94",
+        "bd-3rgq",
+        "bd-21ul",
+        "bd-3ciq",
+        "bd-3ab3"
+      ]
+    },
+    {
+      "sha": "121553c5c07fad2164c714d2d64d3d12e0622d1f",
+      "date": "2026-02-20T18:49:30-06:00",
+      "message": "docs: add 3 design docs, rewrite reproducibility contract, and capture 76 run artifacts across 6 suites",
+      "beads_added": [
+        "bd-29a1",
+        "bd-kr99",
+        "bd-12p",
+        "bd-2rx",
+        "bd-15g2",
+        "bd-352c",
+        "bd-d6h",
+        "bd-1coe",
+        "bd-2nxj",
+        "bd-2u0",
+        "bd-1g5c",
+        "bd-27i1",
+        "bd-kfe4",
+        "bd-19l0",
+        "bd-2onl"
+      ]
+    },
+    {
+      "sha": "2de1cdb335b0ad71583f1b72a389f80659b4df5c",
+      "date": "2026-02-21T20:57:40-06:00",
+      "message": "feat: add adversarial campaign gating, control plane, trust economics, and 60+ new engine modules",
+      "beads_added": [
+        "bd-2gl",
+        "bd-1ai",
+        "bd-j7z",
+        "bd-2sbb",
+        "bd-uvmm",
+        "bd-1ilz",
+        "bd-3hkk",
+        "bd-2lr7",
+        "bd-2mf",
+        "bd-5pk",
+        "bd-36of",
+        "bd-2py0",
+        "bd-2ygl",
+        "bd-1ukb",
+        "bd-3u7",
+        "bd-t2m",
+        "bd-1o7u",
+        "bd-1p4",
+        "bd-1hh4",
+        "bd-2tzx",
+        "bd-2ic",
+        "bd-2mm",
+        "bd-1rdj",
+        "bd-3s6",
+        "bd-2xe",
+        "bd-3u5",
+        "bd-3mu",
+        "bd-1kdc",
+        "bd-jaqy",
+        "bd-2w9w",
+        "bd-30vf",
+        "bd-181",
+        "bd-2wz9",
+        "bd-1ddd",
+        "bd-3rd",
+        "bd-1v90",
+        "bd-3md",
+        "bd-2rk",
+        "bd-3lt3",
+        "bd-11z7",
+        "bd-26o",
+        "bd-10a",
+        "bd-3b5m",
+        "bd-2y5d",
+        "bd-3q36",
+        "bd-3a5e",
+        "bd-3sq4",
+        "bd-6qsi",
+        "bd-2w2g",
+        "bd-m9pa",
+        "bd-23om",
+        "bd-2qx",
+        "bd-uwc",
+        "bd-27i1",
+        "bd-1kzo",
+        "bd-1jqt",
+        "bd-33ce",
+        "bd-1ovk",
+        "bd-1y5",
+        "bd-133a",
+        "bd-29s",
+        "bd-crp",
+        "bd-24bu"
+      ]
+    },
+    {
+      "sha": "f547a4a6c02cd1ad9c33e8073c2c7d0677048578",
+      "date": "2026-02-21T21:01:12-06:00",
+      "message": "chore: update beads metadata and fuzz target from concurrent agents",
+      "beads_added": [
+        "bd-133a"
+      ]
+    },
+    {
+      "sha": "f55c27f91532fefadcfaaf501492aa69652b724d",
+      "date": "2026-02-21T23:27:38-06:00",
+      "message": "chore: capture fuzz adversarial, IR contract, lowering pipeline, metamorphic, and TS normalization test artifacts; update beads metadata",
+      "beads_added": [
+        "bd-16x",
+        "bd-161",
+        "bd-2ql",
+        "bd-1m9",
+        "bd-1fm",
+        "bd-309",
+        "bd-3mu",
+        "bd-3vp",
+        "bd-2f8",
+        "bd-1wa",
+        "bd-2eu",
+        "bd-3vh",
+        "bd-1jqt",
+        "bd-ug9",
+        "bd-tgv",
+        "bd-3jg",
+        "bd-crp"
+      ]
+    },
+    {
+      "sha": "832e46cdef655e9b01bd6177352cc064e583c68d",
+      "date": "2026-02-21T23:29:21-06:00",
+      "message": "chore: integrate concurrent agent updates — extension host manifest validation, object model refinement, and benchmark artifacts",
+      "beads_added": [
+        "bd-1ddd"
+      ]
+    },
+    {
+      "sha": "1feac1e26f1f3b2b3b34b9203e8066ded5a8f883",
+      "date": "2026-02-22T00:39:23-06:00",
+      "message": "chore: update conformance assets, transplanted test metadata, and beads",
+      "beads_added": [
+        "bd-1gcu"
+      ]
+    },
+    {
+      "sha": "32d7c8e803568507ea6f4d223bb6f62ea7de001c",
+      "date": "2026-02-22T11:43:30-06:00",
+      "message": "chore: update CI workflow, add runner scripts, and capture verification artifacts",
+      "beads_added": [
+        "bd-eke",
+        "bd-3u0",
+        "bd-11p",
+        "bd-2yc1",
+        "bd-sdyj",
+        "bd-d93",
+        "bd-3c1",
+        "bd-2ftv",
+        "bd-1a5z",
+        "bd-3qv",
+        "bd-3eu4"
+      ]
+    },
+    {
+      "sha": "0048eeaf244520e4aac90b9ae02f3a2c6ce5d355",
+      "date": "2026-02-22T13:18:00-06:00",
+      "message": "chore: capture verification artifacts for capability witness, replacement lineage, and test262 gates",
+      "beads_added": [
+        "bd-1edh",
+        "bd-3kk3"
+      ]
+    },
+    {
+      "sha": "924222ee4806214c7f6bed6f0a68d4b9b4f4ed22",
+      "date": "2026-02-22T19:57:19-06:00",
+      "message": "feat(engine): add third-party verifier toolkit, one-lever policy, opportunity matrix, and 11 edge-case test suites",
+      "beads_added": [
+        "bd-2vu",
+        "bd-11p",
+        "bd-1nn",
+        "bd-2l6",
+        "bd-181",
+        "bd-2eu",
+        "bd-js4",
+        "bd-3gsv",
+        "bd-1bzp",
+        "bd-19l0"
+      ]
+    },
+    {
+      "sha": "88ef045898caccf0fae4acc3a581038ecf7c8b5d",
+      "date": "2026-02-24T01:48:47-06:00",
+      "message": "Add parser phase0 scalar-reference infrastructure, verification attestation layer, replay diagnostic enrichment, and schema version unification",
+      "beads_added": [
+        "bd-3vh"
+      ]
+    },
+    {
+      "sha": "0a2e0ea1f8d5818b2911b1e9f05a872a66340baa",
+      "date": "2026-02-24T02:06:58-06:00",
+      "message": "Add replay-input validation, evidence linkage, and event-digest chain to e2e harness; update extension registry and CI scripts",
+      "beads_added": [
+        "bd-2mds"
+      ]
+    },
+    {
+      "sha": "2369bdd49d70683d79a16da688e0cd65b5062ce8",
+      "date": "2026-02-24T13:42:07-06:00",
+      "message": "Add SIMD lexer, parallel parser, Bayesian error recovery, 9 new gate/scorecard modules, and expand inline unit tests across engine",
+      "beads_added": [
+        "bd-3bz4.3",
+        "bd-33z",
+        "bd-2pv",
+        "bd-3bz4.2",
+        "bd-3bz4.1",
+        "bd-6pk"
+      ]
+    },
+    {
+      "sha": "07664bf20d9f120e89fb59a5cacd61e44826b870",
+      "date": "2026-02-24T21:40:08-06:00",
+      "message": "docs: add parser verification architecture, contract schema docs, and update README",
+      "beads_added": [
+        "bd-k19z",
+        "bd-1csl",
+        "bd-3jg"
+      ]
+    },
+    {
+      "sha": "9b3889bdbb301cbd181978f18d244230dbedd22a",
+      "date": "2026-02-24T23:55:49-06:00",
+      "message": "chore(engine): concurrent agent updates to regret_bounded_router and issue tracker",
+      "beads_added": [
+        "bd-79tx"
+      ]
+    },
+    {
+      "sha": "8ebf1f58d68afc273fc0337386ef981810d76433",
+      "date": "2026-02-25T02:14:48-06:00",
+      "message": "chore: register new modules, document repro-pack workflow, update harness script",
+      "beads_added": [
+        "bd-mjh3.8.3",
+        "bd-mjh3.8.2",
+        "bd-mjh3.13.3",
+        "bd-2mds.1.3.4",
+        "bd-mjh3.3.4",
+        "bd-mjh3.3.3",
+        "bd-mjh3.16.2",
+        "bd-mjh3.3.2",
+        "bd-2mds.1.5.2",
+        "bd-mjh3.13.2",
+        "bd-2mds.1.6.2",
+        "bd-2mds.1.5.3",
+        "bd-mjh3.3.1"
+      ]
+    },
+    {
+      "sha": "5f8a29eaf5a415fcffa8db018d0df9e24b6beea1",
+      "date": "2026-02-25T03:31:10-06:00",
+      "message": "chore: register 8 new modules, document failover controls gate, wire program constitution",
+      "beads_added": [
+        "bd-mjh3.8.3",
+        "bd-mjh3.17.3",
+        "bd-mjh3.18.1",
+        "bd-mjh3.1",
+        "bd-2mds.1.10.5.1",
+        "bd-2mds.1.5.4.1",
+        "bd-mjh3.3.4",
+        "bd-mjh3.12.7",
+        "bd-2mds.1.10.1",
+        "bd-mjh3.18.3",
+        "bd-mjh3.17.4",
+        "bd-2mds.1.9.3.2",
+        "bd-mjh3.11.1",
+        "bd-2mds.1.9.3.1",
+        "bd-mjh3.17.2",
+        "bd-2mds.1.5.3"
+      ]
+    },
+    {
+      "sha": "2c6074b0501bb943d06b078a7118bde11257c75b",
+      "date": "2026-02-25T14:13:56-06:00",
+      "message": "chore(artifacts): add gate run artifacts and update issue tracker",
+      "beads_added": [
+        "bd-2mds.1.5.4.1",
+        "bd-2mds.1.5.4.2"
+      ]
+    },
+    {
+      "sha": "7ff74f6f91d1aa42e1b78cc51ec89b324edb5923",
+      "date": "2026-02-26T00:03:18-06:00",
+      "message": "chore(repo): update README with new gate sections + beads metadata",
+      "beads_added": [
+        "bd-mjh3.10",
+        "bd-mjh3.11",
+        "bd-2mds.1.9.3",
+        "bd-mjh3.2.4",
+        "bd-2mds.1.4",
+        "bd-2mds.1.3",
+        "bd-2mds.1.9",
+        "bd-2mds.1.2",
+        "bd-2mds.1.9.5",
+        "bd-2mds.1.10.2",
+        "bd-mjh3.2.3",
+        "bd-2mds.1.9.4",
+        "bd-36of",
+        "bd-2mds.1.6",
+        "bd-2mds.1.2.4",
+        "bd-2mds.1.2.4.1",
+        "bd-mjh3.11.3",
+        "bd-mjh3.2.1",
+        "bd-mjh3.11.2",
+        "bd-mjh3.11.5",
+        "bd-2mds.1.4.4.2",
+        "bd-2mds.1.10.5",
+        "bd-2mds.1.4.4.1",
+        "bd-2mds.1.10.5.2",
+        "bd-mjh3.11.4",
+        "bd-2mds.1.2.4.2",
+        "bd-mjh3.11.6",
+        "bd-mjh3.2.2",
+        "bd-mjh3.2"
+      ]
+    },
+    {
+      "sha": "d5b3d5a9731ead846a2f41825bc44bc1135cb209",
+      "date": "2026-02-26T00:45:56-06:00",
+      "message": "chore(engine): update README with Local Semantic Atlas gate section and beads metadata",
+      "beads_added": [
+        "bd-mjh3.20.1",
+        "bd-mjh3.7.1",
+        "bd-mjh3.20.4",
+        "bd-mjh3.4.1"
+      ]
+    },
+    {
+      "sha": "64718cc9dde46268ac0f1bd124a0ae929a193af6",
+      "date": "2026-02-26T02:26:46-06:00",
+      "message": "chore(engine): update README with new gate sections and beads metadata",
+      "beads_added": [
+        "bd-mjh3.4.4",
+        "bd-mjh3.7.3",
+        "bd-mjh3.7.4",
+        "bd-mjh3.7.1",
+        "bd-mjh3.4.3",
+        "bd-mjh3.4.2"
+      ]
+    },
+    {
+      "sha": "3630eabaafde6e6efac2696eedda088efee09c98",
+      "date": "2026-02-26T11:18:53-06:00",
+      "message": "chore(engine): update README, parser docs, and beads metadata",
+      "beads_added": [
+        "bd-mjh3.6.1",
+        "bd-mjh3.7.4",
+        "bd-2mds.1.10.4",
+        "bd-mjh3.9.1",
+        "bd-2mds.1.7.3",
+        "bd-2mds.1.7.2",
+        "bd-mjh3.4.2",
+        "bd-16ei",
+        "bd-mjh3.6.2"
+      ]
+    },
+    {
+      "sha": "905beef8e45228ae941fb69438ed00926221a0df",
+      "date": "2026-02-26T11:42:55-06:00",
+      "message": "chore(engine): update README, release checklist, and beads metadata",
+      "beads_added": [
+        "bd-31ap"
+      ]
+    },
+    {
+      "sha": "9e46ff7d16c334ef66147e35452b8edd53687801",
+      "date": "2026-02-26T15:48:34-06:00",
+      "message": "chore(engine): sync concurrent agent changes to demotion controller tests and beads",
+      "beads_added": [
+        "bd-2mds.1.10",
+        "bd-2mds.1.8.3"
+      ]
+    },
+    {
+      "sha": "8e33fb4d042753f579aab900ff685617db10abff",
+      "date": "2026-02-27T15:27:51-06:00",
+      "message": "test(engine): adapters, utilities, documentation, and metadata updates",
+      "beads_added": [
+        "bd-2mds.1.8.5",
+        "bd-2mds.1.8",
+        "bd-2mds.1.4.4"
+      ]
+    },
+    {
+      "sha": "a6739d4600925f9a7c63887db132775d528da641",
+      "date": "2026-02-28T00:31:24-06:00",
+      "message": "chore(engine): harden rch gate scripts, add RGC replay/runner scripts, and update beads",
+      "beads_added": [
+        "bd-1lsy.2.1",
+        "bd-1lsy.11.4",
+        "bd-1lsy.1.3",
+        "bd-1lsy.1.4",
+        "bd-mjh3.5.2",
+        "bd-1lsy.1.2",
+        "bd-1lsy.2",
+        "bd-1lsy.11.2",
+        "bd-mjh3.20.2",
+        "bd-1lsy.1.5",
+        "bd-1lsy.11.1",
+        "bd-1lsy.11.15",
+        "bd-1lsy.3.1",
+        "bd-1lsy.3.3",
+        "bd-1lsy.3.2",
+        "bd-1lsy.3",
+        "bd-1lsy.11.16",
+        "bd-mjh3.18.2",
+        "bd-1lsy.1.1"
+      ]
+    },
+    {
+      "sha": "6677233c0f0e02e29515268cf01ffd1f6dbcf609",
+      "date": "2026-02-28T16:43:01-06:00",
+      "message": "test(engine): update integration tests, RGC gate script, and sync beads tracker",
+      "beads_added": [
+        "bd-mjh3.19",
+        "bd-mjh3.19.3",
+        "bd-mjh3.18",
+        "bd-mjh3.19.4",
+        "bd-mjh3.11.8",
+        "bd-mjh3.14.1",
+        "bd-1lsy.4",
+        "bd-1lsy.11.12.1",
+        "bd-mjh3.9.1",
+        "bd-mjh3.19.2",
+        "bd-mjh3.14.3",
+        "bd-1lsy.11.5",
+        "bd-1lsy.11.15",
+        "bd-mjh3.18.4",
+        "bd-mjh3.14",
+        "bd-mjh3.14.4",
+        "bd-mjh3.9",
+        "bd-mjh3.15.2",
+        "bd-mjh3.14.2"
+      ]
+    },
+    {
+      "sha": "cb16428e82e16309d7ef6388f3b0ce9312d7a96d",
+      "date": "2026-02-28T22:56:29-06:00",
+      "message": "chore(beads): sync issue tracker with latest status updates and compacted entries",
+      "beads_added": [
+        "bd-1lsy.10.5",
+        "bd-3lt3",
+        "bd-3sq4"
+      ]
+    },
+    {
+      "sha": "019559b91c1db78a3289d8604cf24197bef4564d",
+      "date": "2026-03-01T22:08:49-06:00",
+      "message": "chore(beads): update issue tracker for C1/C2/C3 gates, Phase B validator, wave hardening, and evidence emission",
+      "beads_added": [
+        "bd-mjh3.12.4",
+        "bd-1lsy.11.18",
+        "bd-mjh3.20",
+        "bd-mjh3.12.2",
+        "bd-mjh3.20.3",
+        "bd-1lsy.11.12",
+        "bd-mjh3.12.3",
+        "bd-1lsy.11.12.2"
+      ]
+    },
+    {
+      "sha": "ab50ed02d1cbe4fb0279c773d7e2f889ee035c83",
+      "date": "2026-03-02T00:26:25-06:00",
+      "message": "feat(engine): implement C4 (GA readiness) and C5 (FrankenBrowser integration) cut-line gate specs",
+      "beads_added": [
+        "bd-mjh3.12.4",
+        "bd-mjh3.12.6",
+        "bd-mjh3.5.4",
+        "bd-mjh3.12.5",
+        "bd-1lsy.11.12.2"
+      ]
+    },
+    {
+      "sha": "9a9443d6530a853268037b872b19b20844f8f51c",
+      "date": "2026-03-02T00:52:12-06:00",
+      "message": "harden(scripts): improve parser oracle gate rch recovery, add third-party verifier suite, and fix ripgrep flag usage",
+      "beads_added": [
+        "bd-mjh3.5"
+      ]
+    },
+    {
+      "sha": "f4f3e3339d7f19d71481e9dc84ec3fda829d5b1f",
+      "date": "2026-03-02T12:55:23-06:00",
+      "message": "harden(scripts): add ANSI stripping to rch log parsing, scope drift detection to coverage matrix, and update bead snapshot",
+      "beads_added": [
+        "bd-1lsy.10.9"
+      ]
+    },
+    {
+      "sha": "638d83e4c8e08a655da06723cc18817147f9372e",
+      "date": "2026-03-02T13:21:09-06:00",
+      "message": "Update docs for wave serde tags and parity suite scripts, sync beads",
+      "beads_added": [
+        "bd-1lsy.5"
+      ]
+    },
+    {
+      "sha": "7a038dc10d8d36547868ca789ad847296a5602ba",
+      "date": "2026-03-02T19:56:18-06:00",
+      "message": "Add security conformance runner CLI test, module resolution smoke script, sync beads",
+      "beads_added": [
+        "bd-mjh3.17"
+      ]
+    },
+    {
+      "sha": "0ff60f21abd4a666fccf6fd49c28c63e3b981073",
+      "date": "2026-03-02T21:33:22-06:00",
+      "message": "chore: update docs, test scripts, README, and beads issue tracker",
+      "beads_added": [
+        "bd-1lsy.11.14",
+        "bd-1lsy.11.11",
+        "bd-1lsy.6.2",
+        "bd-1lsy.11.2",
+        "bd-1lsy.9.1",
+        "bd-1lsy.10.7",
+        "bd-1lsy.9",
+        "bd-1lsy.9.2",
+        "bd-1lsy.9.4"
+      ]
+    },
+    {
+      "sha": "c72c0f65d04c6d875db7aa99dc008f1da7c86ccb",
+      "date": "2026-03-03T14:52:39-06:00",
+      "message": "chore: update README with RGC verification pack docs and step-log references, sync beads",
+      "beads_added": [
+        "bd-1lsy.11.6",
+        "bd-1lsy.11.10",
+        "bd-1lsy.11.3",
+        "bd-1lsy.11.9",
+        "bd-1lsy.11.7"
+      ]
+    },
+    {
+      "sha": "24fef19d604e7017fb192f2cca96e38bcbb52bb4",
+      "date": "2026-03-03T15:23:04-06:00",
+      "message": "chore: update README with rch fail-closed notes, sync beads",
+      "beads_added": [
+        "bd-1lsy.11.8",
+        "bd-2mds.1.8.2",
+        "bd-2mds.1.8.3"
+      ]
+    },
+    {
+      "sha": "64bc9799b622d2ed27e6d032835cc98e02af2554",
+      "date": "2026-03-03T19:03:37-06:00",
+      "message": "chore: update README and runbook docs, remove unused imports, sync beads",
+      "beads_added": [
+        "bd-1lsy.7.5",
+        "bd-1lsy.7.2",
+        "bd-1lsy.10.2",
+        "bd-2mds.1.10.4",
+        "bd-1lsy.7.1",
+        "bd-1lsy.7.3",
+        "bd-2mds.1.7.2"
+      ]
+    },
+    {
+      "sha": "114cf11de3847a6ce87e9d4a39b93c19902ed7fa",
+      "date": "2026-03-04T00:34:43-06:00",
+      "message": "docs(engine): add RGC-701 benchmark harness method, RGC-702 statistical validation pipeline documentation, expand runtime diagnostics CLI docs, and update scripts and issue tracker",
+      "beads_added": [
+        "bd-1lsy.5.3",
+        "bd-1lsy.10.1",
+        "bd-1lsy.2.4",
+        "bd-1lsy.8.2",
+        "bd-1lsy.10.8",
+        "bd-1lsy.5.1",
+        "bd-1lsy.5.2"
+      ]
+    },
+    {
+      "sha": "7eb635a411acd2e5a965349d12eeb91339a46ca8",
+      "date": "2026-03-04T16:34:36-06:00",
+      "message": "docs(engine): add RGC-703 performance regression gate documentation, expand verification scripts, and sync issue tracker",
+      "beads_added": [
+        "bd-2mds.1.7.4",
+        "bd-1lsy.8.3",
+        "bd-1lsy.3.2"
+      ]
+    },
+    {
+      "sha": "aec1b54ea1f80fd4c91d7bc5a5cdfbdc74b8aa84",
+      "date": "2026-03-04T18:02:51-06:00",
+      "message": "docs(engine): expand parser verification scripts, update README and issue tracker",
+      "beads_added": [
+        "bd-1lsy.7.4",
+        "bd-2mds.1.7.3"
+      ]
+    },
+    {
+      "sha": "ed7b1de95758a503002f42bca232e7e69f75cafa",
+      "date": "2026-03-04T18:32:11-06:00",
+      "message": "docs(engine): expand metamorphic testing documentation and benchmark E2E suite script, sync issue tracker",
+      "beads_added": [
+        "bd-1lsy.9.3",
+        "bd-1lsy.8",
+        "bd-1lsy.8.1"
+      ]
+    },
+    {
+      "sha": "2d6a3a51fc91a810bde897f108fad9bf1a94f0b5",
+      "date": "2026-03-04T23:30:29-06:00",
+      "message": "test: massive expansion of RGC, FRX, governance, and core verification test suites",
+      "beads_added": [
+        "bd-1lsy.10.6",
+        "bd-1lsy.4.5",
+        "bd-2mds.1.8.4"
+      ]
+    },
+    {
+      "sha": "bd9c988cf6db6a44db705fada1389ddf107a8bc3",
+      "date": "2026-03-05T00:21:43-06:00",
+      "message": "test: comprehensive expansion of RGC, FRX, governance, IFC, and core verification test suites",
+      "beads_added": [
+        "bd-1lsy.4.5",
+        "bd-1lsy.4",
+        "bd-1lsy.2",
+        "bd-1lsy.3"
+      ]
+    },
+    {
+      "sha": "119be920ba532ce0847e72ce54d697251d2e97ee",
+      "date": "2026-03-05T12:13:45-06:00",
+      "message": "feat(scripts): harden rch execution scripts with timeout policy, local fallback rejection, step logging, and remote exit code extraction",
+      "beads_added": [
+        "bd-mjh3.12.6",
+        "bd-mjh3.17",
+        "bd-1lsy.10.5",
+        "bd-3rd",
+        "bd-drjd",
+        "bd-mjh3.6.3"
+      ]
+    },
+    {
+      "sha": "3e7cfe1b0590b7db1220582555d43687f6a8dc2b",
+      "date": "2026-03-05T18:11:23-06:00",
+      "message": "docs(engine): expand FRX pilot rollout harness with phase contracts, migration readiness, and remediation queue; update RGC CI quality gates with regression verdict error codes; add pilot rollout harness suite script",
+      "beads_added": [
+        "bd-1lsy.10.4",
+        "bd-1lsy.10.3"
+      ]
+    },
+    {
+      "sha": "014c72f73ff9dd902b04ce7c0a9cbea7367c1a55",
+      "date": "2026-03-06T23:11:39-06:00",
+      "message": "chore(beads): update issue tracking state",
+      "beads_added": [
+        "bd-1lsy.7.14.1"
+      ]
+    },
+    {
+      "sha": "dd754ea9e1a3b589cf350abb82094b7b80dcefee",
+      "date": "2026-03-07T00:13:16-06:00",
+      "message": "feat(engine): expand hindsight boundary capture with replay validation, policy diff, and additional test coverage",
+      "beads_added": [
+        "bd-1lsy.3.4"
+      ]
+    }
+  ]
+}

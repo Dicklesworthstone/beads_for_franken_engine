@@ -1,0 +1,49 @@
+{
+  "chunked": true,
+  "chunk_count": 8,
+  "chunk_size": 1048576,
+  "total_size": 7927808,
+  "hash": "365559cc3627e1885fe2783d5e3584061665820108de5d533c1ac77a1eee7290",
+  "chunks": [
+    {
+      "path": "chunks/00000.bin",
+      "hash": "b9a1c9e66b0027ce630402758bba5b9e918b9fd594e0f221dcdf7467183226bb",
+      "size": 1048576
+    },
+    {
+      "path": "chunks/00001.bin",
+      "hash": "4ebf16e9ecd8c1a398b527c69dd8aa01245c1852039d852c047df92bcb72514a",
+      "size": 1048576
+    },
+    {
+      "path": "chunks/00002.bin",
+      "hash": "42345416d2f00639dfd34da1ff1e47c65915bf11f61a638766a473edb31110e5",
+      "size": 1048576
+    },
+    {
+      "path": "chunks/00003.bin",
+      "hash": "a11c96493539386bcba022549ec8c574b99ae9f5d76b004b1cf640c351b6c4af",
+      "size": 1048576
+    },
+    {
+      "path": "chunks/00004.bin",
+      "hash": "3d541ab76e23e62b9a130b422ee6599b69a55eb6f4f09f0ad6e71b05c5c24c2c",
+      "size": 1048576
+    },
+    {
+      "path": "chunks/00005.bin",
+      "hash": "5af8ed02e5a6d8ed56e81a0fbd35b9d88fbb0d5380cb347422d6eb6e1aaf8ccc",
+      "size": 1048576
+    },
+    {
+      "path": "chunks/00006.bin",
+      "hash": "833944c2355d21af62c18a0e79f494bedb239d5239d848a7e62b5041c6ea8419",
+      "size": 1048576
+    },
+    {
+      "path": "chunks/00007.bin",
+      "hash": "0553d7917dcad64fd99af8c11ca23b91a68cf8c303bb888122670727f7c1f245",
+      "size": 587776
+    }
+  ]
+}

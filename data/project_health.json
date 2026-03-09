@@ -1,0 +1,76 @@
+{
+  "counts": {
+    "total": 1180,
+    "open": 327,
+    "closed": 853,
+    "blocked": 264,
+    "actionable": 63,
+    "by_status": {
+      "blocked": 7,
+      "closed": 853,
+      "in_progress": 96,
+      "open": 224
+    },
+    "by_type": {
+      "bug": 11,
+      "epic": 58,
+      "feature": 20,
+      "initiative": 1,
+      "task": 1089,
+      "test": 1
+    },
+    "by_priority": {
+      "0": 294,
+      "1": 432,
+      "2": 413,
+      "3": 39,
+      "4": 2
+    }
+  },
+  "graph": {
+    "node_count": 1180,
+    "edge_count": 1916,
+    "density": 0.0013772084932649042,
+    "has_cycles": false,
+    "phase2_ready": true
+  },
+  "velocity": {
+    "closed_last_7_days": 65,
+    "closed_last_30_days": 853,
+    "avg_days_to_close": 0.8956617036611089,
+    "weekly": [
+      {
+        "week_start": "2026-03-09T00:00:00Z",
+        "closed": 0
+      },
+      {
+        "week_start": "2026-03-02T00:00:00Z",
+        "closed": 65
+      },
+      {
+        "week_start": "2026-02-23T00:00:00Z",
+        "closed": 225
+      },
+      {
+        "week_start": "2026-02-16T00:00:00Z",
+        "closed": 563
+      },
+      {
+        "week_start": "2026-02-09T00:00:00Z",
+        "closed": 0
+      },
+      {
+        "week_start": "2026-02-02T00:00:00Z",
+        "closed": 0
+      },
+      {
+        "week_start": "2026-01-26T00:00:00Z",
+        "closed": 0
+      },
+      {
+        "week_start": "2026-01-19T00:00:00Z",
+        "closed": 0
+      }
+    ]
+  }
+}
